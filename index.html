@@ -1,130 +1,55 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pixelo BD — Creative Design Studio</title>
-<meta name="description" content="Pixelo BD — Logo, Poster, Thumbnail, Photo Editing and Creative Design.">
+<title>Pixelo BD | Creative Design Gallery</title>
 <style>
-:root{--bg:#080808;--card:#111;--text:#f5f5f5;--muted:#aaa;--accent:#ff3b30;--line:#242424}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-a{text-decoration:none;color:inherit}
-.container{width:min(1120px,92%);margin:auto}
-header{position:fixed;top:0;width:100%;z-index:20;background:rgba(8,8,8,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.07)}
-.nav{height:70px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-size:24px;font-weight:900;letter-spacing:.5px}.logo span{color:var(--accent)}
-nav{display:flex;gap:25px}nav a{color:#ddd;font-size:14px}nav a:hover{color:#fff}
-.menu{display:none;background:none;border:0;color:white;font-size:25px}
-.hero{min-height:100vh;display:grid;place-items:center;padding:120px 0 70px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;width:500px;height:500px;background:var(--accent);filter:blur(180px);opacity:.14;right:-180px;top:100px}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-.badge{display:inline-block;border:1px solid #333;border-radius:30px;padding:7px 14px;color:#bbb;font-size:13px;margin-bottom:20px}
-h1{font-size:clamp(45px,7vw,82px);line-height:.98;letter-spacing:-3px}
-h1 span{color:var(--accent)}
-.hero p{color:var(--muted);font-size:17px;max-width:620px;margin:24px 0}
-.buttons{display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:13px 20px;border-radius:9px;font-weight:700;border:1px solid #333;display:inline-block}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:white}
-.btn:hover{transform:translateY(-2px)}
-.visual{min-height:410px;border:1px solid #292929;border-radius:24px;background:linear-gradient(145deg,#161616,#090909);display:grid;place-items:center;position:relative;box-shadow:0 25px 80px rgba(0,0,0,.4)}
-.visual .mark{font-size:80px;font-weight:900;letter-spacing:-7px}.visual .mark span{color:var(--accent)}
-.visual small{position:absolute;bottom:25px;color:#777;letter-spacing:4px}
-section{padding:90px 0}
-.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:35px}
-.kicker{color:var(--accent);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h2{font-size:40px;line-height:1.1;margin-top:8px}.lead{color:var(--muted);max-width:600px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
-.card:hover{border-color:#444;transform:translateY(-4px)}
-.icon{font-size:28px;margin-bottom:18px}.card h3{margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
-.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.work{aspect-ratio:1/1;border-radius:16px;border:1px solid #2b2b2b;background:linear-gradient(135deg,#1b1b1b,#0d0d0d);display:flex;align-items:end;padding:20px;overflow:hidden;position:relative}
-.work:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--accent);opacity:.13;filter:blur(25px);right:-50px;top:-50px}
-.work div{position:relative}.work b{font-size:20px}.work p{font-size:13px;color:#999}
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.about-box{border:1px solid #2b2b2b;border-radius:20px;padding:40px;background:#0e0e0e}.about-box strong{font-size:50px;color:var(--accent)}
-.contact{border:1px solid #2b2b2b;border-radius:24px;padding:45px;background:linear-gradient(135deg,#121212,#0b0b0b);display:flex;justify-content:space-between;gap:30px;align-items:center}
-footer{border-top:1px solid #222;padding:25px 0;color:#777;font-size:13px}.social{display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:760px){
-nav{display:none}.menu{display:block}.hero-grid,.about{grid-template-columns:1fr}.visual{min-height:280px}.grid,.portfolio{grid-template-columns:1fr}.section-head{display:block}h2{font-size:34px}.contact{display:block}.contact .buttons{margin-top:20px}
-}
+body{font-family:Arial,sans-serif;background:#0b0b0f;color:#fff}
+header{padding:55px 20px 35px;text-align:center;background:linear-gradient(135deg,#111,#24101a)}
+.logo{font-size:38px;font-weight:800;letter-spacing:2px}
+.logo span{color:#ff3b5c}
+.sub{margin-top:10px;color:#bbb;font-size:15px}
+.gallery{max-width:1100px;margin:35px auto;padding:0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#15151b;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;display:block}
+.info{padding:15px 16px}
+.info h3{font-size:18px}
+.info p{color:#aaa;margin-top:6px;font-size:13px}
+footer{text-align:center;padding:35px 15px;color:#888}
+.btn{display:inline-block;margin-top:15px;padding:11px 18px;border-radius:25px;background:#ff3b5c;color:white;text-decoration:none;font-weight:700}
 </style>
 </head>
 <body>
 <header>
-<div class="container nav">
-<a class="logo" href="#home">Pixelo <span>BD</span></a>
-<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<button class="menu" onclick="alert('উপরের মেনু ব্যবহার করতে নিচের সেকশনগুলোতে স্ক্রল করুন।')">☰</button>
-</div>
+  <div class="logo">Pixelo <span>BD</span></div>
+  <div class="sub">Creative Graphic Design • Posters • Branding</div>
 </header>
 
-<main>
-<section class="hero" id="home">
-<div class="container hero-grid">
-<div>
-<div class="badge">CREATIVE DESIGN STUDIO • BANGLADESH</div>
-<h1>Make your<br>ideas <span>visual.</span></h1>
-<p>Pixelo BD — আপনার ব্র্যান্ড ও সোশ্যাল মিডিয়ার জন্য আধুনিক, premium এবং eye-catching graphic design.</p>
-<div class="buttons">
-<a class="btn primary" href="#portfolio">View Portfolio</a>
-<a class="btn" href="#contact">Let's Work Together</a>
-</div>
-</div>
-<div class="visual"><div class="mark">P<span>B</span></div><small>PIXelo BD</small></div>
-</div>
-</section>
-
-<section id="services">
-<div class="container">
-<div class="section-head"><div><div class="kicker">What I do</div><h2>Creative Services</h2></div><p class="lead">আপনার প্রয়োজন অনুযায়ী clean, modern ও professional design.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">✦</div><h3>Logo Design</h3><p>Brand identity-এর জন্য unique ও memorable logo.</p></div>
-<div class="card"><div class="icon">▣</div><h3>Poster Design</h3><p>Facebook, event ও promotional poster design.</p></div>
-<div class="card"><div class="icon">▶</div><h3>Thumbnail Design</h3><p>YouTube ও Facebook-এর জন্য attention-grabbing thumbnail.</p></div>
-<div class="card"><div class="icon">◈</div><h3>Photo Editing</h3><p>Creative retouching, background editing ও premium photo design.</p></div>
-<div class="card"><div class="icon">▤</div><h3>Social Media Design</h3><p>Page post, cover, banner ও social media graphics.</p></div>
-<div class="card"><div class="icon">✎</div><h3>Custom Design</h3><p>আপনার idea অনুযায়ী custom creative design.</p></div>
-</div>
-</div>
-</section>
-
-<section id="portfolio">
-<div class="container">
-<div class="section-head"><div><div class="kicker">Selected work</div><h2>My Portfolio</h2></div><p class="lead">এখানে আপনার নিজের ডিজাইনগুলোর ছবি বসাতে পারবেন।</p></div>
-<div class="portfolio">
-<div class="work"><div><b>Brand Identity</b><p>Logo & Branding</p></div></div>
-<div class="work"><div><b>Social Poster</b><p>Creative Campaign</p></div></div>
-<div class="work"><div><b>Gaming Design</b><p>Thumbnail & Poster</p></div></div>
-<div class="work"><div><b>Event Poster</b><p>Promotion Design</p></div></div>
-<div class="work"><div><b>Photo Art</b><p>Creative Editing</p></div></div>
-<div class="work"><div><b>Social Media</b><p>Content Design</p></div></div>
-</div>
-</div>
-</section>
-
-<section id="about">
-<div class="container about">
-<div class="about-box"><strong>PB</strong><h3>Pixelo BD</h3><p>Creative Design • Digital Art • Visual Content</p></div>
-<div><div class="kicker">About Pixelo BD</div><h2>Design that gets noticed.</h2><p class="lead" style="margin-top:18px">Pixelo BD একটি creative design page, যেখানে social media content, branding এবং digital artwork-এর জন্য modern visual solution তৈরি করা হয়।</p></div>
-</div>
-</section>
-
-<section id="contact">
-<div class="container">
-<div class="contact">
-<div><div class="kicker">Start a project</div><h2>Let's create something awesome.</h2><p class="lead" style="margin-top:12px">আপনার design প্রয়োজন হলে সরাসরি যোগাযোগ করুন।</p></div>
-<div class="buttons">
-<a class="btn primary" href="https://www.facebook.com/share/19qrhJrHiA/" target="_blank" rel="noopener">Facebook</a>
-<a class="btn" href="https://wa.me/8801892172950" target="_blank" rel="noopener">WhatsApp</a>
-</div>
-</div>
-</div>
-</section>
+<main class="gallery">
+  <div class="card">
+    <img src="1000008514.jpg" alt="Pringles promotional poster">
+    <div class="info"><h3>Product Advertisement</h3><p>Bold promotional poster design</p></div>
+  </div>
+  <div class="card">
+    <img src="1000008512.jpg" alt="Honey promotional poster">
+    <div class="info"><h3>Honey Product Design</h3><p>Premium food & beverage advertising</p></div>
+  </div>
+  <div class="card">
+    <img src="1000008513.jpg" alt="Samosa promotional poster">
+    <div class="info"><h3>Food Advertisement</h3><p>Modern restaurant poster</p></div>
+  </div>
+  <div class="card">
+    <img src="1000008511.jpg" alt="Mango juice promotional poster">
+    <div class="info"><h3>Mango Juice Design</h3><p>Fresh product campaign concept</p></div>
+  </div>
 </main>
 
-<footer><div class="container">© <span id="year"></span> Pixelo BD. All rights reserved.</div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<footer>
+  © 2026 Pixelo BD — Creative Design Studio
+  <br><a class="btn" href="mailto:pixelo.bd@example.com">Contact Pixelo BD</a>
+</footer>
 </body>
 </html>
